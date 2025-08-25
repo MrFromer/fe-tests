@@ -1,0 +1,18 @@
+{
+  "cookies": [],
+  "origins": [
+    {
+      "origin": "https://yavshok.ru",
+      "localStorage": [
+        {
+          "name": "AuthToken",
+          "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ1c2VySWQiOjIwMDUsImlhdCI6MTc1MjE0Njk3MywiZXhwIjoxNzUyMjMzMzczfQ.hSVQbIXmVd9AzYYEKiU3eY6JvhlQvGm5aL1EWvyj4bs"
+        },
+        {
+          "name": "UserData",
+          "value": "{\"id\":2005,\"email\":\"testplaywrite111@gmail.com\",\"name\":\"Neko\",\"age\":30}"
+        }
+      ]
+    }
+  ]
+}
